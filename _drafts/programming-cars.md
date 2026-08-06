@@ -3,6 +3,13 @@ layout: post
 title: programming cars
 ---
 
+# recording audio
+
+- make sure that start and end of samples match up to prevent "popping" when looped
+ - start with wave going down -> end with wave going up
+ - try to match patterns in the wave
+- audacity keybinds j, k, ctrl+1, ctrl+2 are op
+
 # Ryan Juckett's ["Damped Springs"](https://www.ryanjuckett.com/damped-springs/)
 
 - use separate springs for camera distance vs rotation
