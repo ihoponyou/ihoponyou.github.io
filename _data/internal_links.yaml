@@ -2,7 +2,7 @@
   url: /
 - name: about
   url: /about.html
-- name: posts
+- name: blog
   url: /posts.html
 - name: portfolio
   url: /portfolio.html

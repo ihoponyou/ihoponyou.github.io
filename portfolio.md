@@ -17,4 +17,26 @@ title: Portfolio
 
 {% include image-gallery.html folder="/assets/images/brookesia" %}
 
+# Pictures
+
+## atlanta
+
+{% include image-gallery.html folder="/assets/images/atlanta" %}
+
+## home
+
+{% include image-gallery.html folder="/assets/images/home" %}
+
+## east north dakota
+
+{% include image-gallery.html folder="/assets/images/eastnd" %}
+
+## black hills national forest
+
+{% include image-gallery.html folder="/assets/images/blackhills" %}
+
+## west north dakota
+
+{% include image-gallery.html folder="/assets/images/bcc" %}
+
 {% include contact-list.html %}
