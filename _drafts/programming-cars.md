@@ -3,6 +3,9 @@ layout: post
 title: programming cars
 ---
 
+These are my terrible notes I took while trying to implement car physics for an unfinished driving game.
+See a more coherent version [here](https://vehicle-fundamentals.prototypeeverything.com/).
+
 # Ryan Juckett's ["Damped Springs"](https://www.ryanjuckett.com/damped-springs/)
 
 - use separate springs for camera distance vs rotation
